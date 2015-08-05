@@ -31,7 +31,9 @@ Now you can import the produced _fikey-x.x.x.jar_ to your project.
 
 In the starting point of your application initialize the storages:
 
-`FiKeyAuth.initDefaultStorage();`
+```java
+FiKeyAuth.initDefaultStorage();
+```
 
 Create an `Authenticator` object for your backend and pass it the application ID (usually the service's URL):
 

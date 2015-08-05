@@ -1,8 +1,6 @@
 Welcome to the FiKey wiki!
 
 __TOC__
-## Quick navigation
-
 ####[[Prefix]]
 ####[[FiKey]]
 ####[[The example server]]

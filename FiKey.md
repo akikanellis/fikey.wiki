@@ -17,11 +17,15 @@ FiKey uses the Yubico U2F server library which is included as a separate module.
 
 Navigate to the fikey-core module:
 
-`cd fikey-core`
+```
+cd fikey-core
+```
 
 Package with Maven:
 
-`mvn package`
+```
+mvn package
+```
 
 Now you can import the produced _fikey-x.x.x.jar_ to your project.
 
@@ -31,13 +35,15 @@ Now you can import the produced _fikey-x.x.x.jar_ to your project.
 
 In the starting point of your application initialize the storages:
 
-```java
+```Java
 FiKeyAuth.initDefaultStorage();
 ```
 
 Create an `Authenticator` object for your backend and pass it the application ID (usually the service's URL):
 
-`Authenticator fiKeyAuth = new FiKeyAuth(APP_ID);`
+```Java
+Authenticator fiKeyAuth = new FiKeyAuth(APP_ID);
+```
 
 ### Registration
 

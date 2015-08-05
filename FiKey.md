@@ -85,7 +85,7 @@ And the minimum amount of username characters like so:
 FiKeyAuth.setMinimumUsernameCharacters(5);
 ```
 
-For customizing the storage, the only thing one would have to do, would be to implement the appropriate interface, add his data structure logic and then “feed” his object to the API. There are three different type of storages one could implement: `U2fDeviceStorage`, `U2fRequestStorage` and `U2fUserStorage`.
+For customizing the storage, the only thing one would have to do, would be to implement the appropriate interface, add his data structure logic and then _feed_ his object to the API. There are three different type of storages one could implement: `U2fDeviceStorage`, `U2fRequestStorage` and `U2fUserStorage`.
 
 For example someone could use his own custom device storage like this:
 

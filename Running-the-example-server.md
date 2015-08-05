@@ -9,7 +9,7 @@ An example server is provided to easier understand how simple it is to add U2F r
 * [Java Development Kit 8+](http://www.oracle.com/technetwork/java/javase/downloads/)
 * [Maven 3.3.3+](https://maven.apache.org/download.cgi)
 
-Packaging
+### Packaging
 
 Navigate to the fikey-server-example module:
 

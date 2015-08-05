@@ -94,11 +94,11 @@ _Implement the `U2fDeviceStorage` interface:_
 ```java
 public class CustomDeviceStorage implements U2fDeviceStorage {
 
-    private static CustomDeviceStorage INSTANCE = new CustomDeviceStorage ();
+    private static CustomDeviceStorage INSTANCE = new CustomDeviceStorage();
 
     // Add a data structure to store the devices for each user
 
-    private CustomDeviceStorage () {
+    private CustomDeviceStorage() {
     }
 
     public static CustomDeviceStorage getInstance() {

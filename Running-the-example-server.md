@@ -39,7 +39,7 @@ java -jar fikey-server-example-x.x.x.jar server fikey-config.yml
 
 Enter the website by pointing a U2F compatible browser (like Chrome) to:
 
-https://localhost:8080/
+[https://localhost:8080/](https://localhost:8080/)
 
 Stop the server on the terminal:
 

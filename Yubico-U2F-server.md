@@ -204,3 +204,91 @@ dictionary X509ExtensionParameters {
 ```
 
 The key field contains the textual representation of the OID of the extension to match against. The value field contains the matching value when compared to the extensions OctetString value when interpreted as an ASCII string. If the value field is missing, any value will be accepted, as long as the certificate has the extension with the given key.
+
+## App ID
+
+### Terminology
+
+#### Application
+
+A set of functionality provided by a common entity (the application owner), and perceived by the user as belonging together. For example, PayPal is an application that allows users to pay for stuff.
+
+#### Facets
+
+An (application) facet is how an application is implemented on various platforms. For example, the application PayPal may have an Android app, an iOS app, and a Web app. These are all facets of the PayPal application.
+
+#### Facet ID
+
+A platform-specific identifier (URI) for an application facet.
+* For the Web, the Facet ID is the web origin, written as a URI without a path (and therefore without a trailing slash). For example `https://login.paypal.com`.
+* For Android, the Facet ID is the URI `android:apk-key-hash:<hash-of-apk-signing-cert>`.
+* For iOS, the Facet ID is the `URI ios:bundle-id:<ios-bundle-id-of-app>`.
+
+### What should someone use for an App ID?
+
+The _Application ID_, or _AppID_, is a string that declares which facets that belong to this application.
+
+#### Single-facet apps
+
+If an app only has one facet the AppID can simply be the ID of that facet. For example:
+
+```
+https://example.com
+```
+
+#### Multi-facet apps
+
+If an app has many facets the AppID should be an HTTPS URL that resolves to a JSON list of facet IDs. For example:
+
+```
+https://example.com/app-id.json
+```
+
+which could resolve to the following JSON content:
+
+```json
+{
+  "trustedFacets" : [{
+    "version": { "major": 1, "minor" : 0 },
+    "ids": [
+        "https://login.example.com",
+        "https://secure.example.com",
+        "android:apk-key-hash:585215fd5153209a7e246f53286035838a0be227"
+    ]
+  }]
+}
+```
+
+## Customization
+
+Customization should be mainly done on the package `Crypto` which holds the cryptographic functionality of the library:
+
+![Crypto package diagram](images/diagrams/crypto-package.png)  
+
+For example one could implement the `ChallengeGenerator`:
+
+```java
+public interface ChallengeGenerator {
+    byte[] generateChallenge();
+}
+```
+
+and provide a custom one:
+
+```java
+public class RandomChallengeGenerator implements ChallengeGenerator {
+
+    private final SecureRandom random = new SecureRandom();
+
+    @Override
+    public byte[] generateChallenge() {
+        byte[] randomBytes = new byte[32];
+        random.nextBytes(randomBytes);
+        return randomBytes;
+    }
+}
+```
+
+Customization could also be done on `U2F` which is the main object of the library holding its core functionality:
+
+![U2F class diagram](images/diagrams/u2f-class.png)

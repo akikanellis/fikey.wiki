@@ -23,7 +23,7 @@ Package with Maven:
 mvn package
 ```
 
-Usage
+## Usage
 
 Make sure your directory contains these files:
 

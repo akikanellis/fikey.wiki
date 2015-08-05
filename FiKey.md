@@ -35,13 +35,13 @@ Now you can import the produced _fikey-x.x.x.jar_ to your project.
 
 In the starting point of your application initialize the storages:
 
-```Java
+```java
 FiKeyAuth.initDefaultStorage();
 ```
 
 Create an `Authenticator` object for your backend and pass it the application ID (usually the service's URL):
 
-```Java
+```java
 Authenticator fiKeyAuth = new FiKeyAuth(APP_ID);
 ```
 
@@ -50,6 +50,7 @@ Authenticator fiKeyAuth = new FiKeyAuth(APP_ID);
 For a new user registration you need to use 3 methods of the FiKey object. Your frontend should first provide you with the username and password of the new user and FiKey will take care of the rest and notify you (through exceptions) if something went wrong. Then you need to trigger the start of the device authentication and it's finishing through the other two FiKey registration operations. FiKey will store all the data that you need so the only thing you would have to do is execute each of the 3 appropriate methods when needed and handling their exceptions.
 
 The basic outline is like this:
+
 1. `fiKeyAuth.registerUser(username, password);`
 2. `fiKeyAuth.startDeviceRegistration(username);`
 3. `fiKeyAuth.finishDeviceRegistration(response, username);`
@@ -59,6 +60,7 @@ The basic outline is like this:
 Similarly to registration you only have to execute the 3 appropriate methods again and make sure you handle the exceptions, everything else is taken care of.
 
 Outline:
+
 1. `fiKeyAuth.authenticateUser(username, password);`
 2. `fiKeyAuth.startDeviceAuthentication(username);`
 3. `fiKeyAuth.finishDeviceAuthentication(response, username);`
@@ -73,11 +75,15 @@ The FiKey API also offers some runtime customization to make it very easy to inc
 
 You can set the illegal password characters like so:
 
-`FiKeyAuth.setDisallowedPasswordCharacters("%$&");`
+```java
+FiKeyAuth.setDisallowedPasswordCharacters("%$&");
+```
 
 And the minimum amount of username characters like so:
 
-`FiKeyAuth.setMinimumUsernameCharacters(5);`
+```java
+FiKeyAuth.setMinimumUsernameCharacters(5);
+```
 
 For customizing the storage, the only thing one would have to do, would be to implement the appropriate interface, add his data structure logic and then “feed” his object to the API. There are three different type of storages one could implement: `U2fDeviceStorage`, `U2fRequestStorage` and `U2fUserStorage`.
 
@@ -85,7 +91,7 @@ For example someone could use his own custom device storage like this:
 
 _Implement the `U2fDeviceStorage` interface:_
 
-```
+```java
 public class CustomDeviceStorage implements U2fDeviceStorage {
 
     private static CustomDeviceStorage INSTANCE = new CustomDeviceStorage ();
@@ -118,6 +124,8 @@ public class CustomDeviceStorage implements U2fDeviceStorage {
 
 _Feed the API with an instantiation of the `CustomDeviceStorage`:_
 
-`FiKeyAuth.setDeviceStorage(CustomDeviceStorage.getInstance());`
+```java
+FiKeyAuth.setDeviceStorage(CustomDeviceStorage.getInstance());
+```
 
 Other customizations can be done by directly altering the source code as long as the appropriate interfaces are implemented so that the main functionality of the API will not break.

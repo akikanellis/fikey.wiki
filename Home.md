@@ -1,2 +1,0 @@
-# FiKey
-FiKey is a high-level customizable API for easily taking advantage of the U2F authentication in an online service. The API wraps the [Yubico U2F](https://developers.yubico.com/java-u2flib-server/) in order to provide a highly customizable and vastly easier API to use, along with extra and streamlined functionality.

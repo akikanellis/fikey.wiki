@@ -1,14 +1,14 @@
-## What is FIDO
+### What is FIDO
 The FIDO (Fast IDentity Online) Alliance is a non-profit organization nominally formed in July 2012 to address the lack of interoperability among strong authentication devices as well as the problems users face with creating and remembering multiple usernames and passwords. The FIDO Alliance plans to change the nature of authentication by developing specifications that define an open, scalable, interoperable set of mechanisms that supplant reliance on passwords to securely authenticate users of online services. This new standard for security devices and browser plugins will allow any website or cloud application to interface with a broad variety of existing and future FIDO-enabled devices that the user has for online security.
 
-## FIDO UAF
+### FIDO UAF
 This specification provides a password-less experience for the user. The user registers just their device on an online service using an authentication mechanism determined by the service like swiping a finger. After the registration the user just has to present the device again and perform the authentication action in order to authenticate himself on the online service.
 
-## FIDO U2F
+### FIDO U2F
 The U2F protocol is used to enhance security in an online service through a standardized way of doing two-factor authentication. Upon registration the user will user a username and password like before but then he has to present his second factor device in order to complete the registration. This way the service can simplify its passwords (like 4-digit PIN) without compromising security. Upon authentication, after using his username and password to authenticate himself, the user has to also present the second factor device.
 
-## How it works
+### How it works
 Both of the FIDO protocols provide strong authentication by using standard public key cryptography techniques. During registration with a service, the user’s device (like a Yubico key) creates a new key pair (private and public); it allows the service access to the public one to register with it and it retains the private key. During authentication, the user locally “unlocks” the private key by performing a secure action (like pressing a button on his device) and then the device proves possession of the private key to the service by signing a challenge.
 
-## Yubico
+### Yubico
 [Yubico](https://www.yubico.com/) was founded in 2007 and their first product was the [YubiKey](https://www.yubico.com/products/yubikey-hardware/yubikey-2/) which is a second authentication method based on a unique physical token which cannot be duplicated or recorded, providing a credential based on something only an authorized user possesses. Yubico also released a FIDO U2F compatible YubiKey as well as an open source server library for incorporating backend U2F support on a server called [Yubico U2F server](https://developers.yubico.com/java-u2flib-server/). 

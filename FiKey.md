@@ -57,7 +57,7 @@ The basic outline is like this:
 
 #### Register a new user
 
-![](images/diagrams/register-new-user.png =100x)
+![](images/diagrams/register-new-user.png|width=700px)
 
 #### Start device registration
 

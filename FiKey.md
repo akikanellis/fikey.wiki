@@ -61,7 +61,7 @@ The basic outline is like this:
 
 #### Start device registration
 
-![](images/diagrams/start-device-registration.png)
+![](images/diagrams/start-device-registration.png =100x)
 
 #### Finish device registration
 

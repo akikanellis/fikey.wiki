@@ -6,13 +6,13 @@ Yubico U2F-server is a library developed by Yubico for providing U2F functionali
 
 The basic class diagram of the library is this:
 
-![Yubico U2F-server class diagram](images/diagrams/yubico-u2f-server.png)
+[[images/diagrams/yubico-u2f-server.png]]
 
 As you can see the Yubico server library is quite complex and great consideration should be taken when customizing it.
 
 The full layout of the library is this:
 
-![Yubico U2F-server full class diagram](images/diagrams/yubico-u2f-server-full.png)
+[[images/diagrams/yubico-u2f-server-full.png]]
 
 ## Attestation and metadata
 

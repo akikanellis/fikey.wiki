@@ -1,3 +1,5 @@
+[[Home]]
+
 [[Prefix]]
 * [What is FIDO](https://github.com/dkanellis/FiKey/wiki/Prefix#what-is-fido)
 * [FIDO UAF](https://github.com/dkanellis/FiKey/wiki/Prefix#fido-uaf)

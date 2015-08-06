@@ -16,6 +16,7 @@
 
 [[The example server]]
 * [What it is](https://github.com/dkanellis/FiKey/wiki/the-example-server#what-it-is)
+* [What it uses](https://github.com/dkanellis/FiKey/wiki/the-example-server#what-it-uses)
 * [Installation](https://github.com/dkanellis/FiKey/wiki/the-example-server#installation)
 * [Usage](https://github.com/dkanellis/FiKey/wiki/the-example-server#usage)
 

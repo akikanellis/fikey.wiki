@@ -6,7 +6,7 @@ U2F is a challenge-response protocol extended with _phishing_ and _MitM protecti
 
 We start out with a simple challenge-response authentication flow, based on public-key cryptography. The U2F device has a private key k<sub>priv</sub> and the RP is given the corresponding public key k<sub>pub</sub>. The key pair is generated in the device’s tamper-resistant execution environment, from where k<sub>priv</sub> cannot leave.
 
-[[images/diagrams/auth_flow1.svg]]
+![test](images/diagrams/auth_flow1.svg)
 
 ### Phishing and MitM protection
 

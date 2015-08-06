@@ -263,7 +263,7 @@ which could resolve to the following JSON content:
 
 Customization should be mainly done on the package `Crypto` which holds the cryptographic functionality of the library:
 
-![Crypto package diagram](images/diagrams/crypto-package.png)  
+[[images/diagrams/crypto-package.png]] 
 
 For example one could implement the `ChallengeGenerator`:
 
@@ -291,4 +291,4 @@ public class RandomChallengeGenerator implements ChallengeGenerator {
 
 Customization could also be done on `U2F` which is the main object of the library holding its core functionality:
 
-![U2F class diagram](images/diagrams/u2f-class.png)
+[[images/diagrams/u2f-class.png]]

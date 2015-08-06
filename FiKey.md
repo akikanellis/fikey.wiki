@@ -61,11 +61,11 @@ The basic outline is like this:
 
 #### Start device registration
 
-![](images/diagrams/start-device-registration.png)
+[[images/diagrams/start-device-registration.png|width=200px]]
 
 #### Finish device registration
 
-![](images/diagrams/finish-device-registration.png)
+[[images/diagrams/finish-device-registration.png|width=200px]]
 
 ### Authentication
 
@@ -79,15 +79,15 @@ Outline:
 
 #### Authenticate user
 
-![](images/diagrams/authenticate-user.png)
+[[images/diagrams/authenticate-user.png|width=200px]]
 
 #### Start device authentication
 
-![](images/diagrams/start-device-authentication.png)
+[[images/diagrams/start-device-authentication.png|width=200px]]
 
 #### Finish device authentication
 
-![](images/diagrams/finish-device-authentication.png)
+[[images/diagrams/finish-device-authentication.png|width=200px]]
 
 ### Documentation
 

@@ -6,7 +6,7 @@ U2F is a challenge-response protocol extended with _phishing_ and _MitM protecti
 
 We start out with a simple challenge-response authentication flow, based on public-key cryptography. The U2F device has a private key k<sub>priv</sub> and the RP is given the corresponding public key k<sub>pub</sub>. The key pair is generated in the device’s tamper-resistant execution environment, from where k<sub>priv</sub> cannot leave.
 
-![test](images/diagrams/auth_flow1.svg)
+[[images/diagrams/auth_flow1.png]]
 
 ### Phishing and MitM protection
 
@@ -17,7 +17,7 @@ Additions to the authentication flow:
 * Origin (URI) — prevents phishing.
 * TLS Channel ID (optional) — prevents MitM.
 
-[[auth_flow2.svg]]
+[[auth_flow2.png]]
 
 ### Application-specific keys
 
@@ -31,7 +31,7 @@ Additions to the authentication flow:
 * Key handle, stored by the server together with k<sub>pub</sub>.
 * App ID, used for scoping a key handle.
 
-[[images/diagrams/auth_flow3.svg]]
+[[images/diagrams/auth_flow3.png]]
 
 ### Device cloning detection
 
@@ -41,7 +41,7 @@ Additions to the authentication flow:
 
 * A counter, sent from the device to the RP.
 
-[[images/diagrams/auth_flow4.svg]]
+[[images/diagrams/auth_flow4.png]]
 
 ### Device attestation
 
@@ -51,7 +51,7 @@ Additions to the registration flow:
 
 * Attestation certificate
 
-[[images/diagrams/reg_flow.svg]]
+[[images/diagrams/reg_flow.png]]
 
 ## Key generation
 

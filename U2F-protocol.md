@@ -17,7 +17,7 @@ Additions to the authentication flow:
 * Origin (URI) — prevents phishing.
 * TLS Channel ID (optional) — prevents MitM.
 
-[[auth_flow2.png]]
+[[images/diagrams/auth_flow2.png]]
 
 ### Application-specific keys
 

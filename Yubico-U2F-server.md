@@ -292,3 +292,7 @@ public class RandomChallengeGenerator implements ChallengeGenerator {
 Customization could also be done on `U2F` which is the main object of the library holding its core functionality:
 
 [[images/diagrams/u2f-class.png]]
+
+## Documentation
+
+Full documentation can be found [here](https://developers.yubico.com/java-u2flib-server/JavaDoc/).

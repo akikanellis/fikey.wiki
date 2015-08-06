@@ -57,11 +57,11 @@ The basic outline is like this:
 
 #### Register a new user
 
-![](images/diagrams/register-new-user.png)
+![](images/diagrams/register-new-user.png =10x)
 
 #### Start device registration
 
-![](images/diagrams/start-device-registration.png =100x)
+![](images/diagrams/start-device-registration.png)
 
 #### Finish device registration
 

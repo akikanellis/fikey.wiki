@@ -2,6 +2,10 @@
 
 An example server is provided to easier understand how simple it is to add U2F registration and authentication on a website using FiKey.
 
+## What it uses
+
+The FiKey server example uses the [Dropwizard 0.8.1](http://www.dropwizard.io/) framework for the backend server, FiKey for the registration and authentication functionality, as well as the U2F Javascript API 1.0 to get the responses from the device on the frontend.
+
 ## Installation
 
 ### Prerequisites

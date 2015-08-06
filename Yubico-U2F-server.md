@@ -10,7 +10,7 @@ The basic class diagram of the library is this:
 
 As you can see the Yubico server library is quite complex and great consideration should be taken when customizing it.
 
-The full layout of the library is this:
+The full layout of the library is this (open the image in a new tab):
 
 [[images/diagrams/yubico-u2f-server-full.png]]
 

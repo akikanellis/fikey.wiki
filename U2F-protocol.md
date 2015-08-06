@@ -6,7 +6,7 @@ U2F is a challenge-response protocol extended with _phishing_ and _MitM protecti
 
 We start out with a simple challenge-response authentication flow, based on public-key cryptography. The U2F device has a private key k<sub>priv</sub> and the RP is given the corresponding public key k<sub>pub</sub>. The key pair is generated in the device’s tamper-resistant execution environment, from where k<sub>priv</sub> cannot leave.
 
-[[auth_flow1.svg]]
+[[images/diagrams/auth_flow1.svg]]
 
 ### Phishing and MitM protection
 
@@ -31,7 +31,7 @@ Additions to the authentication flow:
 * Key handle, stored by the server together with k<sub>pub</sub>.
 * App ID, used for scoping a key handle.
 
-[[auth_flow3.svg]]
+[[images/diagrams/auth_flow3.svg]]
 
 ### Device cloning detection
 
@@ -41,7 +41,7 @@ Additions to the authentication flow:
 
 * A counter, sent from the device to the RP.
 
-[[auth_flow4.svg]]
+[[images/diagrams/auth_flow4.svg]]
 
 ### Device attestation
 
@@ -51,7 +51,7 @@ Additions to the registration flow:
 
 * Attestation certificate
 
-[[reg_flow.svg]]
+[[images/diagrams/reg_flow.svg]]
 
 ## Key generation
 
@@ -85,6 +85,6 @@ For a U2F device with lots of (tamper-resistant) storage, the above implementati
 
 _Key generation scheme used by Yubico U2F devices:_
 
-[[key_generation.png]]
+[[images/diagrams/key_generation.png]]
  
 When a user registers one of Yubico’s U2F devices with a new service, the service provides an AppID (this is tied to the URL of the site and prevents phishing). The U2F device generates a nonce, N. We then take the AppID and the Nonce and run them through HMAC-SHA256 (a one-way keyed function), using a device-specific secret as the key. This device-specific key is generated on-chip at the time of manufacturing (just like the master key would be, if we were using regular key wrapping). The output of the hash function becomes the private key, and the nonce, together with a MAC, becomes our key handle. During authentication, the MAC helps to ensure that a key handle is only valid for the particular combination of device and AppID that it was created for during registration.

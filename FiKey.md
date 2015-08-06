@@ -55,6 +55,18 @@ The basic outline is like this:
 2. `fiKeyAuth.startDeviceRegistration(username);`
 3. `fiKeyAuth.finishDeviceRegistration(response, username);`
 
+#### Register a new user
+
+![](images/diagrams/register-new-user.png)
+
+#### Start device registration
+
+![](images/diagrams/start-device-registration.png)
+
+#### Finish device registration
+
+![](images/diagrams/finish-device-registration.png)
+
 ### Authentication
 
 Similarly to registration you only have to execute the 3 appropriate methods again and make sure you handle the exceptions, everything else is taken care of.
@@ -64,6 +76,18 @@ Outline:
 1. `fiKeyAuth.authenticateUser(username, password);`
 2. `fiKeyAuth.startDeviceAuthentication(username);`
 3. `fiKeyAuth.finishDeviceAuthentication(response, username);`
+
+#### Authenticate user
+
+![](images/diagrams/authenticate-user.png)
+
+#### Start device authentication
+
+![](images/diagrams/start-device-authentication.png)
+
+#### Finish device authentication
+
+![](images/diagrams/finish-device-authentication.png)
 
 ### Documentation
 

@@ -1,4 +1,4 @@
-Welcome to the FiKey wiki!
+Welcome to the FiKey wiki! This is an API designed to make it as simple as possible to implement U2F user registration and authentication on a service.
 
 ## Quick navigation
 

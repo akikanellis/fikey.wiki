@@ -4,7 +4,7 @@ FiKey is a high-level API for easily taking advantage of the U2F authentication 
 
 ## What it uses
 
-FiKey uses the Yubico U2F server library which is included as a separate module. The FiKey server example uses [Dropwizard 0.8.1](http://www.dropwizard.io/) for the backend server, FiKey for the registration and authentication functionality, as well as the U2F Javascript API to get the responses from the device on the frontend.
+FiKey uses the Yubico U2F server library which is included as a separate module for direct access to the source code.
 
 ## Installation
 
